@@ -1,0 +1,16 @@
+{
+  "build": "pf7u-71f2b9",
+  "stack": [
+    "go",
+    "csharp",
+    "java"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 852,
+  "rev": "npz7-5028"
+}
+# t86aym
