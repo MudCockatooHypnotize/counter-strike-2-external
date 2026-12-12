@@ -1,0 +1,18 @@
+[project]
+name = "counter-strike-2-external"
+version = "0.3.0"
+description = "Sample preset printer for Counter-Strike 2"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+counter-strike-2-external = "counter_strike_2_external.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+# 92ck-b61c
+# dfy5np
